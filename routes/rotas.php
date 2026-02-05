@@ -17,6 +17,9 @@ else if ($url == "/04-02-26/cachorros"){
 else if ($url == "/04-02-26/peixes"){
     peixespage();
 }
+else if ($url == "/04-02-26/coelhos"){
+    coelhospage();
+}
 else if ($url == "/04-02-26/pesquisa"){
     pesquisapage();
 }

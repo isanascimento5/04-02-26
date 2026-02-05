@@ -16,9 +16,10 @@
         <li class="<?= $active['cachorros'] ?>"><a href="/04-02-26/cachorros">Cachorros</a></li>
         <li class="<?= $active['gatos'] ?>"><a href="/04-02-26/gatos">Gatos</a></li>
         <li class="<?= $active['peixes'] ?>"><a href="/04-02-26/peixes">Peixes</a></li>
+        <li class="<?= $active['coelhos'] ?>"><a href="/04-02-26/coelhos">Coelhos</a></li>
     </ul>
 </nav>
-<?php if(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) != "/canil/pesquisa"):?>
+<?php if(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) != "/04-02-26/pesquisa"):?>
 <section class="banner" style="background-image: url('<?= $banner?>')"><?= $title ?></section>
 <h2><?= $title ?> disponíveis para adoção</h2>
 <?php endif;?>

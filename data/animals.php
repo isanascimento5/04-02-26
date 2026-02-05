@@ -120,7 +120,57 @@ $items = [
         'color' => 'preto',
         'genre' => 'masculino',
         'type'  => 'peixe'
+    ],
+    [
+        'image' => 'images/29.03.2021_Coelho.png',
+        'name'  => 'coelho-do-mato',
+        'color' => 'branco com marron',
+        'genre' => 'masculino',
+        'type'  => 'coelho'
+    ],
+    [
+        'image' => 'images/710353108-coelho.webp',
+        'name'  => 'coelho-da-floresta',
+        'color' => 'preto com branco',
+        'genre' => 'masculino',
+        'type'  => 'coelho'
+    ],
+    [
+        'image' => 'images/coelho-de-estimacao-2.jpg',
+        'name'  => 'coelho-de-estimacao',
+        'color' => 'marron com branco',
+        'genre' => 'masculino',
+        'type'  => 'coelho'
+    ],
+    [
+        'image' => 'images/coelho-inverno-petlove.jpg',
+        'name'  => 'coelho-de-inverno',
+        'color' => 'marron com branco',
+        'genre' => 'masculino',
+        'type'  => 'coelho'
+    ],
+    [
+        'image' => 'images/criacao-de-coelhos.jpg',
+        'name'  => 'criacao-de-coelhos-selvagens',
+        'color' => 'marron e branco',
+        'genre' => 'masculino',
+        'type'  => 'coelho'
+    ],
+    [
+    'image' => 'images/mini-coelho-capa.png',
+    'name'  => 'mini-coelho',
+    'color' => 'preto com branco',
+    'genre' => 'masculino',
+    'type'  => 'coelho'
+    ],
+    [
+        'image' => 'images/reproducao-de-coelhos-3.jpg',
+        'name'  => 'coelho',
+        'color' => 'branco com cinza',
+        'genre' => 'masculino',
+        'type'  => 'coelho'
     ]
+    
 ];
 
 

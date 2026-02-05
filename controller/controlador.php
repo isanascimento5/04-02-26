@@ -4,7 +4,8 @@ $active = [
     "main" => "",
     "cachorros" => "",
     "gatos" => "",
-    "peixes" => ""
+    "peixes" => "",
+    "coelhos" => ""
 ];
 
 function mainpage() {
@@ -45,6 +46,18 @@ function peixespage() {
     $title = "peixes";
     $content =array_filter($items, function($animal){
         return $animal['type'] == "peixe";
+    });
+
+    include "./include/layout.php";
+
+}
+function coelhospage() {
+    global  $items, $active;
+    $active ['coelhos'] = 'active';
+    $banner = "./images/banner_rabbits.jpg";
+    $title = "coelhos";
+    $content =array_filter($items, function($animal){
+        return $animal['type'] == "coelho";
     });
 
     include "./include/layout.php";
